@@ -2,9 +2,14 @@
 *.exe
 *.o
 .DS_Store
+
 # Mac/Linux executables without extension
 patient_intake_form
+loan_payment_estimate
 a.out
+
 
 # VS Code settings
 .vscode/
+tempCodeRunnerFile*
+
