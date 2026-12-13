@@ -2,3 +2,9 @@
 *.exe
 *.o
 .DS_Store
+# Mac/Linux executables without extension
+patient_intake_form
+a.out
+
+# VS Code settings
+.vscode/
