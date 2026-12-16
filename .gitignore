@@ -1,16 +1,15 @@
+# Ignore all compiled executables without extension (macOS/Linux)
+*
+!*.*
+!*/
+!README.md
+!.gitignore
+!.gitkeep
+
+# Compiled artifacts & system files
 *.out
 *.exe
 *.o
 .DS_Store
-
-# Mac/Linux executables without extension
-patient_intake_form
-loan_payment_estimate
-shipping_label
-a.out
-
-
-# VS Code settings
 .vscode/
 tempCodeRunnerFile*
-
